@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="Form Presensi Makan" id="ui-presensi">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="960" height="660" as="geometry"/>
+        </mxCell>
+        <mxCell id="sidebar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="180" height="660" as="geometry"/>
+        </mxCell>
+        <mxCell id="slogo" value="SI-GIZI" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=14;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="35" width="180" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="srole" value="Guru Panel" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;fontColor=#95a5a6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="180" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu2" value="Presensi Makan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#34495e;strokeColor=none;align=left;fontSize=10;fontColor=#ffffff;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="20" y="100" width="180" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="780" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="htitle" value="Input Presensi Makan Harian" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=16;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="200" y="30" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="infobar" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#2196f3;" vertex="1" parent="1">
+          <mxGeometry x="220" y="85" width="740" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="infodate" value="Tanggal: Rabu, 22 Januari 2026" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;spacingLeft=15;fontColor=#1565c0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="90" width="250" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="infomenu" value="Menu: Nasi + Ayam Goreng + Sayur Bayam (450 kkal)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacingLeft=15;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="220" y="110" width="400" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="alertbadge" value="2 siswa alergi telur" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ff9800;fontSize=10;fontColor=#e65100;" vertex="1" parent="1">
+          <mxGeometry x="810" y="100" width="130" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="filterbar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="150" width="740" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="filterlbl" value="Kelas:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="220" y="160" width="50" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="filterinput" value="Kelas 1A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#cccccc;align=left;spacingLeft=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="280" y="158" width="150" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="filtercount" value="Total: 32 siswa | Hadir: 30" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;spacingLeft=20;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="450" y="160" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="tablehead" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#e0e0e0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="210" width="740" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="th1" value="No" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="210" width="40" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="th2" value="NISN" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="210" width="100" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="th3" value="Nama Siswa" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=10;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="360" y="210" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="th4" value="Alergi" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="540" y="210" width="80" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="th5" value="Status Makan" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="620" y="210" width="340" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="245" width="740" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td11" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="245" width="40" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td12" value="0012345678" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="245" width="100" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td13" value="Ahmad Rizki" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="360" y="245" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td14" value="-" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="540" y="245" width="80" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td15a" value="Habis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4caf50;strokeColor=none;fontColor=#ffffff;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="640" y="258" width="50" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td15b" value="Sisa Sedikit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="700" y="258" width="70" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td15c" value="Sisa Banyak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="780" y="258" width="70" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td15d" value="Tidak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="860" y="258" width="50" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff8e1;strokeColor=#ffc107;" vertex="1" parent="1">
+          <mxGeometry x="220" y="290" width="740" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td21" value="2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="290" width="40" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td22" value="0012345679" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="290" width="100" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td23" value="Budi Santoso (Alergi)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;spacingLeft=10;fontColor=#e65100;" vertex="1" parent="1">
+          <mxGeometry x="360" y="290" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="td24" value="Telur" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc80;strokeColor=#ff9800;fontSize=8;fontColor=#e65100;" vertex="1" parent="1">
+          <mxGeometry x="555" y="302" width="50" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="td25a" value="Habis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="640" y="303" width="50" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td25b" value="Sisa Sedikit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f39c12;strokeColor=none;fontColor=#ffffff;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="700" y="303" width="70" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td25c" value="Sisa Banyak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="780" y="303" width="70" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="td25d" value="Tidak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontColor=#666666;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="860" y="303" width="50" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="morerows" value="... dan 28 siswa lainnya ..." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#888888;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="220" y="340" width="740" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="summary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="385" width="740" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="sumtitle" value="Ringkasan Presensi Hari Ini" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=12;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="220" y="395" width="250" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sumstat1" value="Habis: 25" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4caf50;strokeColor=none;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="425" width="100" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="sumstat2" value="Sisa Sedikit: 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f39c12;strokeColor=none;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="425" width="120" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="sumstat3" value="Sisa Banyak: 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e67e22;strokeColor=none;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="425" width="120" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="sumstat4" value="Tidak Makan: 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e74c3c;strokeColor=none;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="640" y="425" width="120" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="btncancel" value="Batal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="485" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="btnsave" value="Simpan Presensi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=none;fontColor=#ffffff;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="485" width="600" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

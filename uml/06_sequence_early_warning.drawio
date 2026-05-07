@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="Sequence Early Warning" id="seq-early-warning">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Title -->
+        <mxCell id="title" value="SEQUENCE DIAGRAM - EARLY WARNING SYSTEM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="500" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Actor: Admin (Stick Figure) -->
+        <mxCell id="actor1" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="55" y="60" width="30" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor1lbl" value="Admin" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="125" width="60" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline1" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70" y="145" as="sourcePoint"/>
+            <mxPoint x="70" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Object: Form Pengukuran -->
+        <mxCell id="obj1" value="&lt;b&gt;:FormPengukuran&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="140" y="70" width="130" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline2" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="205" y="110" as="sourcePoint"/>
+            <mxPoint x="205" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Object: PengukuranController -->
+        <mxCell id="obj2" value="&lt;b&gt;:PengukuranController&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="310" y="70" width="150" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline3" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="385" y="110" as="sourcePoint"/>
+            <mxPoint x="385" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Object: GiziCalculator -->
+        <mxCell id="obj3" value="&lt;b&gt;:GiziCalculator&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="510" y="70" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline4" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="570" y="110" as="sourcePoint"/>
+            <mxPoint x="570" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Object: PengukuranFisik Model -->
+        <mxCell id="obj4" value="&lt;b&gt;:PengukuranFisik&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="680" y="70" width="130" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline5" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="745" y="110" as="sourcePoint"/>
+            <mxPoint x="745" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Object: Dashboard -->
+        <mxCell id="obj5" value="&lt;b&gt;:Dashboard&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="870" y="70" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifeline6" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="920" y="110" as="sourcePoint"/>
+            <mxPoint x="920" y="680" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Activation Bar Admin -->
+        <mxCell id="act1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="65" y="160" width="10" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 1: Input data pengukuran -->
+        <mxCell id="msg1" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="75" y="170" as="sourcePoint"/>
+            <mxPoint x="200" y="170" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg1lbl" value="1: inputPengukuran(siswa, tb, bb)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="70" y="150" width="180" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar Form -->
+        <mxCell id="act2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="200" y="170" width="10" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 2: Submit form -->
+        <mxCell id="msg2" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="200" as="sourcePoint"/>
+            <mxPoint x="380" y="200" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2lbl" value="2: store(siswa_id, tb, bb)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="230" y="180" width="140" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar Controller -->
+        <mxCell id="act3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="380" y="200" width="10" height="230" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 3: Calculate IMT -->
+        <mxCell id="msg3" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="240" as="sourcePoint"/>
+            <mxPoint x="565" y="240" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3lbl" value="3: calculateIMT(tb, bb)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="410" y="220" width="140" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar GiziCalculator -->
+        <mxCell id="act4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="565" y="240" width="10" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 4: Return IMT -->
+        <mxCell id="msg4" value="" style="endArrow=open;html=1;strokeColor=#000000;strokeWidth=1;dashed=1;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="565" y="270" as="sourcePoint"/>
+            <mxPoint x="390" y="270" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4lbl" value="4: imt, statusGizi" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="420" y="250" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 5: Get previous data -->
+        <mxCell id="msg5" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="310" as="sourcePoint"/>
+            <mxPoint x="740" y="310" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5lbl" value="5: getLast2Months(siswa_id)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="480" y="290" width="180" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar PengukuranFisik -->
+        <mxCell id="act5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="740" y="310" width="10" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 6: Return history -->
+        <mxCell id="msg6" value="" style="endArrow=open;html=1;strokeColor=#000000;strokeWidth=1;dashed=1;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="340" as="sourcePoint"/>
+            <mxPoint x="390" y="340" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6lbl" value="6: historiPengukuran[]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="490" y="320" width="150" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 7: Check decline -->
+        <mxCell id="msg7" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="380" as="sourcePoint"/>
+            <mxPoint x="565" y="380" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7lbl" value="7: checkWeightDecline(histori)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="180" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar GiziCalculator 2 -->
+        <mxCell id="act6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="565" y="380" width="10" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 8: Return warning status -->
+        <mxCell id="msg8" value="" style="endArrow=open;html=1;strokeColor=#000000;strokeWidth=1;dashed=1;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="565" y="410" as="sourcePoint"/>
+            <mxPoint x="390" y="410" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8lbl" value="8: isWarning: boolean" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="420" y="390" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Alt Fragment -->
+        <mxCell id="alt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="450" width="900" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="altlbl" value="alt" style="text;html=1;strokeColor=none;fillColor=#000000;align=center;verticalAlign=middle;fontSize=10;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="450" width="30" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="altcond1" value="[isWarning = true]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000;fontStyle=3;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="85" y="450" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar Controller 2 -->
+        <mxCell id="act7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="380" y="480" width="10" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 9: Flag student -->
+        <mxCell id="msg9" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="500" as="sourcePoint"/>
+            <mxPoint x="740" y="500" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9lbl" value="9: updateStatus(siswa_id, 'butuh_perhatian')" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="480" width="240" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 10: Add to warning list -->
+        <mxCell id="msg10" value="" style="endArrow=block;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="540" as="sourcePoint"/>
+            <mxPoint x="915" y="540" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10lbl" value="10: addToEarlyWarningList(siswa)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="550" y="520" width="200" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Activation Bar Dashboard -->
+        <mxCell id="act8" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="915" y="540" width="10" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 11: Notify admin -->
+        <mxCell id="msg11" value="" style="endArrow=open;html=1;strokeColor=#000000;strokeWidth=1;dashed=1;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="915" y="580" as="sourcePoint"/>
+            <mxPoint x="75" y="580" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11lbl" value="11: tampilkanAlertEarlyWarning()" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="560" width="200" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Divider -->
+        <mxCell id="divider" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="610" as="sourcePoint"/>
+            <mxPoint x="950" y="610" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="altcond2" value="[isWarning = false]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000;fontStyle=3;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="610" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Message 12: Normal save -->
+        <mxCell id="msg12" value="" style="endArrow=open;html=1;strokeColor=#000000;strokeWidth=1;dashed=1;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="640" as="sourcePoint"/>
+            <mxPoint x="75" y="640" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg12lbl" value="12: successMessage" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="170" y="620" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

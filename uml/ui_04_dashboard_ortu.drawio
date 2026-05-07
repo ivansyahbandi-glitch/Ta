@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="Dashboard Orang Tua" id="ui-dashboard-ortu">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Browser Frame -->
+        <mxCell id="browser" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="960" height="660" as="geometry"/>
+        </mxCell>
+        
+        <!-- Header -->
+        <mxCell id="header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="960" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="logo" value="🍽️ SI-GIZI" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#ffffff;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="20" y="30" width="120" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="navhome" value="Beranda" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="35" width="80" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="navgrafik" value="Grafik" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="290" y="35" width="60" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="navriwayat" value="Riwayat Makan" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="360" y="35" width="100" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="👤 Ibu Ahmad Rizki  ▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;fontColor=#ffffff;spacingRight=20;" vertex="1" parent="1">
+          <mxGeometry x="800" y="35" width="180" height="25" as="geometry"/>
+        </mxCell>
+        
+        <!-- Welcome Card -->
+        <mxCell id="welcome" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="95" width="920" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="welcometxt" value="Selamat Datang, Ibu/Bapak dari" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#666666;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="250" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="childname" value="Ahmad Rizki" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="135" width="300" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="childinfo" value="Kelas 1A - SDN 01 Sukamaju | NISN: 0012345678" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#888888;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="165" width="400" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Current Status Badge -->
+        <mxCell id="statusbadge" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#4caf50;" vertex="1" parent="1">
+          <mxGeometry x="750" y="110" width="190" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="statuslbl" value="Status Gizi Terkini" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="750" y="115" width="190" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="statusval" value="✅ NORMAL" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#2e7d32;" vertex="1" parent="1">
+          <mxGeometry x="750" y="135" width="190" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="statusdate" value="Update: 22 Jan 2026" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="750" y="160" width="190" height="15" as="geometry"/>
+        </mxCell>
+        
+        <!-- Stats Row -->
+        <mxCell id="statbox1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="215" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat1lbl" value="Tinggi Badan" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="40" y="225" width="200" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat1val" value="115.5 cm" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="200" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat1trend" value="↑ +0.5 cm dari bulan lalu" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#4caf50;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="200" height="15" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="statbox2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="215" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat2lbl" value="Berat Badan" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="260" y="225" width="200" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat2val" value="25.3 kg" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="250" width="200" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat2trend" value="↑ +0.1 kg dari bulan lalu" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#4caf50;" vertex="1" parent="1">
+          <mxGeometry x="260" y="280" width="200" height="15" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="statbox3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="215" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat3lbl" value="IMT (Indeks Massa Tubuh)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="480" y="225" width="200" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat3val" value="18.9" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="250" width="200" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat3trend" value="Kategori: Normal" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="480" y="280" width="200" height="15" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="statbox4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="215" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat4lbl" value="Kehadiran Makan Bulan Ini" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="700" y="225" width="260" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat4val" value="18/20 hari (90%)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="250" width="260" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="stat4trend" value="Makanan habis: 16 kali | Sisa: 2 kali" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="700" y="280" width="260" height="15" as="geometry"/>
+        </mxCell>
+        
+        <!-- Growth Chart -->
+        <mxCell id="chartcard" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="325" width="580" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="charttitle" value="📈 Grafik Pertumbuhan Anak (6 Bulan Terakhir)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="335" width="400" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="chartarea" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#e0e0e0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="370" width="540" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="chartplaceholder" value="[Line Chart]&#10;&#10;BB (kg)&#10;26 ─┬─────────────────────────────────&#10;    │                            ●&#10;25 ─┼───────────────────●────●───    &#10;    │           ●───●───            &#10;24 ─┼───●───●───                    &#10;    │                                &#10;23 ─┴─────────────────────────────────&#10;      Agt  Sep  Okt  Nov  Des  Jan&#10;&#10;── BB    ── TB (skala berbeda)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontFamily=Courier New;spacingLeft=20;spacingTop=20;" vertex="1" parent="1">
+          <mxGeometry x="60" y="370" width="540" height="260" as="geometry"/>
+        </mxCell>
+        
+        <!-- Recent Menu -->
+        <mxCell id="menucard" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="325" width="320" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="menutitle" value="🍽️ Menu Makan Hari Ini" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="640" y="335" width="250" height="25" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="menuitem1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8e1;strokeColor=#ffc107;" vertex="1" parent="1">
+          <mxGeometry x="660" y="375" width="280" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu1time" value="🌅 Sarapan (07:30)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;spacingLeft=10;fontColor=#f57c00;" vertex="1" parent="1">
+          <mxGeometry x="660" y="380" width="180" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu1name" value="Nasi Goreng Sayur + Telur Mata Sapi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="400" width="280" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu1kal" value="Kalori: 350 kkal | Protein: 12g" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=9;fontColor=#888888;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="420" width="200" height="15" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="menuitem2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#2196f3;" vertex="1" parent="1">
+          <mxGeometry x="660" y="460" width="280" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu2time" value="☀️ Makan Siang (12:00)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;spacingLeft=10;fontColor=#1976d2;" vertex="1" parent="1">
+          <mxGeometry x="660" y="465" width="180" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu2name" value="Nasi + Ayam Goreng + Sayur Bayam" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="485" width="280" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu2kal" value="Kalori: 450 kkal | Protein: 25g" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=9;fontColor=#888888;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="505" width="200" height="15" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="menustat" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#4caf50;" vertex="1" parent="1">
+          <mxGeometry x="660" y="545" width="280" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="menustatval" value="✅ Anak Anda sudah makan dan HABIS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#2e7d32;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="555" width="280" height="25" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="menunote" value="💡 Tidak ada alergi makanan yang tercatat" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=9;fontColor=#888888;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="660" y="600" width="280" height="20" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,221 @@
+<mxfile host="app.diagrams.net" modified="2026-01-27T10:26:00.000Z" agent="Mozilla/5.0" version="22.1.0" etag="activity-early-warning" type="device">
+  <diagram id="activity-early-warning" name="Activity Diagram - Early Warning System">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Activity Diagram: Early Warning System" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontStyle=1;fontSize=16;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="280" y="20" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane-sistem" value="Sistem" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="360" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane-admin" value="Admin/Guru" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="60" width="240" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane-ortu" value="Orang Tua" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="60" width="220" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="195" y="80" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="act-simpan-pengukuran" value="Data Pengukuran Fisik&#xa;Baru Tersimpan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="130" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-ambil-riwayat" value="Ambil Riwayat Pengukuran&#xa;(2-3 Bulan Terakhir)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="190" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-analisis-trend" value="Analisis Trend&#xa;Pertumbuhan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="260" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dec-status-gizi" value="Status&#xa;Gizi?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="170" y="320" width="80" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act-cek-sangat-kurus" value="Cek: Sangat Kurus&#xa;(Z-Score &lt; -3 SD)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-cek-kurus" value="Cek: Kurus&#xa;(Z-Score &lt; -2 SD)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="490" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-cek-gemuk" value="Cek: Gemuk/Obesitas&#xa;(Z-Score &gt; +2 SD)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="230" y="420" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dec-bb-turun" value="BB Turun&#xa;2x Berturut?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="230" y="490" width="90" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dec-perlu-warning" value="Perlu&#xa;Warning?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="170" y="590" width="80" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act-create-warning" value="Buat Record&#xa;Early Warning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="690" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-set-prioritas" value="Set Prioritas Warning:&#xa;- Tinggi (Sangat Kurus/Gemuk)&#xa;- Sedang (Kurus, BB Turun)&#xa;- Rendah (Perlu Perhatian)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="105" y="750" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act-tampil-dashboard" value="Tampilkan di Dashboard&#xa;Admin/Kepala Sekolah" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="400" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-admin-review" value="Review Daftar Siswa&#xa;dengan Warning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="470" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dec-tindakan" value="Tindakan&#xa;Lanjut?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="490" y="545" width="80" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act-kirim-notif" value="Kirim Notifikasi&#xa;ke Orang Tua" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="640" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-update-status" value="Update Status&#xa;Warning: &#39;Ditangani&#39;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="710" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-ortu-terima" value="Terima Notifikasi&#xa;Peringatan Gizi Anak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="470" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-ortu-lihat" value="Lihat Detail Status&#xa;Gizi di Aplikasi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="545" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-ortu-grafik" value="Lihat Grafik&#xa;Pertumbuhan Anak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="620" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act-ortu-tindak" value="Tindak Lanjut:&#xa;Konsultasi ke Puskesmas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="695" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="740" y="780" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="end2" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="515" y="780" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-1" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="start" target="act-simpan-pengukuran">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-2" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-simpan-pengukuran" target="act-ambil-riwayat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-3" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-ambil-riwayat" target="act-analisis-trend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-4" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-analisis-trend" target="dec-status-gizi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-5a" value="[Sangat Kurus]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-status-gizi" target="act-cek-sangat-kurus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-5b" value="[Kurus]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-status-gizi" target="act-cek-kurus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="390" />
+              <mxPoint x="125" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-5c" value="[Gemuk]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-status-gizi" target="act-cek-gemuk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="295" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-5d" value="[Normal]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-status-gizi" target="dec-bb-turun">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-6a" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-cek-sangat-kurus" target="dec-perlu-warning">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-6b" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-cek-kurus" target="dec-perlu-warning">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-6c" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-cek-gemuk" target="dec-perlu-warning">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="295" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-6d" value="[Ya]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-bb-turun" target="dec-perlu-warning">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-7" value="[Ya]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-perlu-warning" target="act-create-warning">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-8" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-create-warning" target="act-set-prioritas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-9" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-set-prioritas" target="act-tampil-dashboard">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="785" />
+              <mxPoint x="350" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-10" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-tampil-dashboard" target="act-admin-review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-11" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-admin-review" target="dec-tindakan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-12" value="[Ya]" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="dec-tindakan" target="act-kirim-notif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-13" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-kirim-notif" target="act-update-status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-14" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-kirim-notif" target="act-ortu-terima">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-15" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-ortu-terima" target="act-ortu-lihat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-16" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-ortu-lihat" target="act-ortu-grafik">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-17" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-ortu-grafik" target="act-ortu-tindak">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-18" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-ortu-tindak" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-19" value="" style="endArrow=classic;html=1;strokeColor=#000000;" edge="1" parent="1" source="act-update-status" target="end2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-20" value="[Tidak]" style="endArrow=classic;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="dec-perlu-warning" target="end2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="625" />
+              <mxPoint x="350" y="750" />
+              <mxPoint x="530" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-21" value="[Tidak]" style="endArrow=classic;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="dec-bb-turun" target="end2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="525" />
+              <mxPoint x="340" y="750" />
+              <mxPoint x="530" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-22" value="[Tidak]" style="endArrow=classic;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="dec-tindakan" target="end2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
