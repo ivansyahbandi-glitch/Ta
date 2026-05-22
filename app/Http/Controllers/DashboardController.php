@@ -117,9 +117,9 @@ class DashboardController extends Controller
         })->get();
 
         return [
-            'baik' => $pengukuranTerakhir->whereIn('status_gizi', ['Gizi Baik', 'Gizi Kurang Ringan', 'Gizi Lebih'])->count(),
-            'kurang' => $pengukuranTerakhir->where('status_gizi', 'Gizi Kurang')->count(),
-            'lebih' => $pengukuranTerakhir->whereIn('status_gizi', ['Obesitas', 'Obesitas Berat'])->count(),
+            'baik' => $pengukuranTerakhir->where('status_gizi', 'Gizi Baik')->count(),
+            'kurang' => $pengukuranTerakhir->whereIn('status_gizi', ['Gizi Kurang', 'Gizi Kurang Ringan'])->count(),
+            'lebih' => $pengukuranTerakhir->whereIn('status_gizi', ['Gizi Lebih', 'Obesitas', 'Obesitas Berat'])->count(),
             'buruk' => $pengukuranTerakhir->where('status_gizi', 'Gizi Buruk')->count(),
         ];
     }
@@ -226,9 +226,9 @@ class DashboardController extends Controller
 
             $data[] = [
                 'bulan' => $bulan->format('M Y'),
-                'baik' => $pengukuran->whereIn('status_gizi', ['Gizi Baik', 'Gizi Kurang Ringan', 'Gizi Lebih'])->count(),
-                'kurang' => $pengukuran->where('status_gizi', 'Gizi Kurang')->count(),
-                'lebih' => $pengukuran->whereIn('status_gizi', ['Obesitas', 'Obesitas Berat'])->count(),
+                'baik' => $pengukuran->where('status_gizi', 'Gizi Baik')->count(),
+                'kurang' => $pengukuran->whereIn('status_gizi', ['Gizi Kurang', 'Gizi Kurang Ringan'])->count(),
+                'lebih' => $pengukuran->whereIn('status_gizi', ['Gizi Lebih', 'Obesitas', 'Obesitas Berat'])->count(),
                 'buruk' => $pengukuran->where('status_gizi', 'Gizi Buruk')->count(),
             ];
         }

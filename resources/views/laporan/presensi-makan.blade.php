@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Laporan Presensi Makan - {{ $kelas->nama_kelas }} - {{ $bulan->translatedFormat('F Y') }}</title>
+    <title>Laporan Siswa MGB Tidak Habis - {{ $kelas->nama_kelas }} - {{ $bulan->translatedFormat('F Y') }}</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * { font-family: 'Inter', sans-serif; margin: 0; padding: 0; box-sizing: border-box; }
@@ -64,7 +64,7 @@
         </div>
 
         <div class="laporan-title">
-            <h4>LAPORAN PRESENSI MAKAN HARIAN</h4>
+            <h4>LAPORAN SISWA MGB TIDAK HABIS</h4>
             <p>Periode: {{ $bulan->translatedFormat('F Y') }}</p>
         </div>
 
@@ -113,11 +113,9 @@
                         <td class="keterangan-cell">{{ $ds['keterangan'] ?? '-' }}</td>
                     </tr>
                     @endforeach
-                    {{-- Ringkasan per hari --}}
                     <tr class="summary-row">
                         <td colspan="2" style="text-align:right;">Ringkasan:</td>
                         <td colspan="2" style="font-size:0.75rem;">
-                            <span class="badge badge-habis">Habis: {{ $hari['habis'] }}</span>
                             <span class="badge badge-sedikit">Sisa Sedikit: {{ $hari['sisa_sedikit'] }}</span>
                             <span class="badge badge-banyak">Sisa Banyak: {{ $hari['sisa_banyak'] }}</span>
                             <span class="badge badge-tidak">Tidak Makan: {{ $hari['tidak_makan'] }}</span>
@@ -128,7 +126,7 @@
         </div>
         @empty
         <div style="text-align:center;padding:40px;color:#999;">
-            <p>Belum ada data presensi makan untuk periode ini.</p>
+            <p>Semua siswa menghabiskan MGB pada periode ini. 🎉</p>
         </div>
         @endforelse
 

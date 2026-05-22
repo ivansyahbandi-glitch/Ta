@@ -99,7 +99,7 @@ class LaporanController extends Controller
     }
 
     /**
-     * Laporan Presensi Makan per Kelas — detail per siswa + keterangan
+     * Laporan Siswa MGB Tidak Habis — hanya siswa yang tidak menghabiskan makanan
      */
     public function presensiMakan(Request $request)
     {
@@ -115,15 +115,16 @@ class LaporanController extends Controller
             ->orderBy('nama_lengkap')
             ->get();
 
-        // Ambil semua presensi di bulan tersebut untuk kelas ini
+        // Ambil presensi yang TIDAK HABIS di bulan tersebut untuk kelas ini
         $presensi = PresensiMakan::with('siswa')
             ->whereIn('siswa_id', $siswaList->pluck('id'))
             ->whereYear('tanggal', $bulan->year)
             ->whereMonth('tanggal', $bulan->month)
+            ->where('status_makan', '!=', 'Habis')
             ->orderBy('tanggal')
             ->get();
 
-        // Detail harian: grouped by tanggal, setiap entry punya data per siswa
+        // Detail harian: grouped by tanggal
         $detailHarian = $presensi->groupBy(fn($p) => $p->tanggal->format('Y-m-d'))
             ->sortKeys()
             ->map(function ($items, $tgl) {
@@ -132,7 +133,6 @@ class LaporanController extends Controller
                     'menu' => $items->first()->nama_menu ?? '-',
                     'alergen' => $items->first()->alergen ?? '-',
                     'total' => $items->count(),
-                    'habis' => $items->where('status_makan', 'Habis')->count(),
                     'sisa_sedikit' => $items->where('status_makan', 'Sisa Sedikit')->count(),
                     'sisa_banyak' => $items->where('status_makan', 'Sisa Banyak')->count(),
                     'tidak_makan' => $items->where('status_makan', 'Tidak Makan')->count(),
@@ -147,63 +147,7 @@ class LaporanController extends Controller
         return view('laporan.presensi-makan', compact('kelas', 'bulan', 'siswaList', 'detailHarian'));
     }
 
-    /**
-     * Laporan Riwayat Presensi Per Siswa (grid harian)
-     */
-    public function riwayatPresensiSiswa(Request $request)
-    {
-        $request->validate([
-            'kelas_id' => 'required|exists:kelas,id',
-            'bulan' => 'required|date_format:Y-m',
-        ]);
 
-        $kelas = Kelas::findOrFail($request->kelas_id);
-        $bulan = Carbon::createFromFormat('Y-m', $request->bulan);
-        $jumlahHari = $bulan->daysInMonth;
-
-        // Buat array tanggal dalam bulan
-        $tanggalList = [];
-        for ($d = 1; $d <= $jumlahHari; $d++) {
-            $tanggalList[] = $bulan->copy()->day($d);
-        }
-
-        $siswaList = Siswa::where('kelas_id', $kelas->id)
-            ->orderBy('nama_lengkap')
-            ->get();
-
-        // Ambil semua presensi bulan ini
-        $presensi = PresensiMakan::whereIn('siswa_id', $siswaList->pluck('id'))
-            ->whereYear('tanggal', $bulan->year)
-            ->whereMonth('tanggal', $bulan->month)
-            ->get()
-            ->groupBy('siswa_id');
-
-        // Susun data grid: siswa x tanggal
-        $grid = $siswaList->map(function ($siswa) use ($presensi, $tanggalList) {
-            $dataSiswa = $presensi->get($siswa->id, collect());
-            $harian = [];
-            $totals = ['habis' => 0, 'sisa_sedikit' => 0, 'sisa_banyak' => 0, 'tidak_makan' => 0];
-
-            foreach ($tanggalList as $tgl) {
-                $record = $dataSiswa->first(fn($p) => $p->tanggal->format('Y-m-d') === $tgl->format('Y-m-d'));
-                $status = $record ? $record->status_makan : null;
-                $harian[] = $status;
-
-                if ($status === 'Habis') $totals['habis']++;
-                elseif ($status === 'Sisa Sedikit') $totals['sisa_sedikit']++;
-                elseif ($status === 'Sisa Banyak') $totals['sisa_banyak']++;
-                elseif ($status === 'Tidak Makan') $totals['tidak_makan']++;
-            }
-
-            return [
-                'siswa' => $siswa,
-                'harian' => $harian,
-                'totals' => $totals,
-            ];
-        });
-
-        return view('laporan.riwayat-presensi-siswa', compact('kelas', 'bulan', 'tanggalList', 'grid'));
-    }
 
     /**
      * Rekap Presensi Makan Seluruh Kelas — dikelompokkan per menu

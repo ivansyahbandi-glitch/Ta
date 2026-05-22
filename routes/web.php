@@ -55,7 +55,6 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('laporan/status-gizi', [LaporanController::class, 'statusGizi'])->name('laporan.status-gizi');
     Route::get('laporan/rekap-gizi', [LaporanController::class, 'rekapGizi'])->name('laporan.rekap-gizi');
     Route::get('laporan/presensi-makan', [LaporanController::class, 'presensiMakan'])->name('laporan.presensi-makan');
-    Route::get('laporan/riwayat-presensi-siswa', [LaporanController::class, 'riwayatPresensiSiswa'])->name('laporan.riwayat-presensi-siswa');
     Route::get('laporan/rekap-presensi', [LaporanController::class, 'rekapPresensi'])->name('laporan.rekap-presensi');
 });
 
@@ -73,7 +72,6 @@ Route::middleware(['auth', 'role:guru'])->prefix('guru')->name('guru.')->group(f
     Route::get('laporan', [LaporanController::class, 'index'])->name('laporan.index');
     Route::get('laporan/status-gizi', [LaporanController::class, 'statusGizi'])->name('laporan.status-gizi');
     Route::get('laporan/presensi-makan', [LaporanController::class, 'presensiMakan'])->name('laporan.presensi-makan');
-    Route::get('laporan/riwayat-presensi-siswa', [LaporanController::class, 'riwayatPresensiSiswa'])->name('laporan.riwayat-presensi-siswa');
     Route::get('laporan/rekap-presensi', [LaporanController::class, 'rekapPresensi'])->name('laporan.rekap-presensi');
 });
 
