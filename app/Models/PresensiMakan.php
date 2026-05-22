@@ -11,7 +11,8 @@ class PresensiMakan extends Model
 
     protected $fillable = [
         'siswa_id',
-        'jadwal_id',
+        'nama_menu',
+        'alergen',
         'tanggal',
         'status_makan',
         'keterangan',
@@ -25,11 +26,6 @@ class PresensiMakan extends Model
     public function siswa(): BelongsTo
     {
         return $this->belongsTo(Siswa::class);
-    }
-
-    public function jadwalMakan(): BelongsTo
-    {
-        return $this->belongsTo(JadwalMakan::class, 'jadwal_id');
     }
 
     public function recorder(): BelongsTo

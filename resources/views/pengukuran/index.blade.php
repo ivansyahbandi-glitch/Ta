@@ -4,7 +4,7 @@
 @section('content')
 @php $prefix = auth()->user()->role === 'admin' ? 'admin' : 'guru'; @endphp
 <div class="d-flex justify-content-between align-items-center mb-3">
-    <h6 class="mb-0 fw-bold">Riwayat Pengukuran Fisik</h6>
+    <h6 class="mb-0 fw-bold">Pengukuran Fisik — {{ $bulan ? \Carbon\Carbon::createFromFormat('Y-m', $bulan)->translatedFormat('F Y') : 'Semua Bulan' }}</h6>
     <a href="{{ route($prefix . '.pengukuran.create') }}" class="btn btn-primary btn-sm">
         <i class="bi bi-plus-circle me-1"></i> Input Pengukuran
     </a>
@@ -13,7 +13,11 @@
 <div class="chart-card mb-3">
     <form method="GET" class="row g-2 align-items-end">
         <div class="col-md-3">
-            <label class="form-label small fw-semibold">Filter Kelas</label>
+            <label class="form-label small fw-semibold">Bulan</label>
+            <input type="month" name="bulan" class="form-control form-control-sm" value="{{ $bulan ?? '' }}">
+        </div>
+        <div class="col-md-3">
+            <label class="form-label small fw-semibold">Kelas</label>
             <select name="kelas_id" class="form-select form-select-sm">
                 <option value="">Semua Kelas</option>
                 @foreach($kelasList as $k)
@@ -21,26 +25,31 @@
                 @endforeach
             </select>
         </div>
-        <div class="col-md-2">
-            <button class="btn btn-primary btn-sm w-100"><i class="bi bi-filter me-1"></i>Filter</button>
+        <div class="col-md-3">
+            <label class="form-label small fw-semibold">Cari Nama / NISN</label>
+            <input type="text" name="search" class="form-control form-control-sm" placeholder="Ketik nama atau NISN..." value="{{ request('search') }}">
+        </div>
+        <div class="col-md-3 d-flex gap-2">
+            <button class="btn btn-primary btn-sm flex-fill"><i class="bi bi-search me-1"></i>Cari</button>
+            <a href="{{ route($prefix . '.pengukuran.index') }}" class="btn btn-outline-secondary btn-sm flex-fill"><i class="bi bi-x-circle me-1"></i>Reset</a>
         </div>
     </form>
 </div>
 
 <div class="table-card">
     <div class="table-responsive">
-        <table class="table table-hover">
+        <table class="table table-hover table-mobile-cards">
             <thead><tr><th>Tanggal</th><th>Siswa</th><th>Kelas</th><th>TB (cm)</th><th>BB (kg)</th><th>IMT</th><th>Status Gizi</th><th>Pencatat</th>@if(auth()->user()->isAdmin())<th style="width:120px;">Aksi</th>@endif</tr></thead>
             <tbody>
                 @forelse($pengukuran as $p)
                 <tr>
-                    <td>{{ $p->tgl_ukur->format('d/m/Y') }}</td>
-                    <td><strong>{{ $p->siswa->nama_lengkap }}</strong></td>
-                    <td>{{ $p->siswa->kelas->nama_kelas }}</td>
-                    <td>{{ $p->tinggi_badan }}</td>
-                    <td>{{ $p->berat_badan }}</td>
-                    <td>{{ $p->imt }}</td>
-                    <td>
+                    <td data-label="Tanggal">{{ $p->tgl_ukur->format('d/m/Y') }}</td>
+                    <td data-label="Siswa"><strong>{{ $p->siswa->nama_lengkap }}</strong></td>
+                    <td data-label="Kelas">{{ $p->siswa->kelas->nama_kelas }}</td>
+                    <td data-label="TB (cm)">{{ $p->tinggi_badan }}</td>
+                    <td data-label="BB (kg)">{{ $p->berat_badan }}</td>
+                    <td data-label="IMT">{{ $p->imt }}</td>
+                    <td data-label="Status Gizi">
                         @php
                             $badgeClass = match($p->status_gizi) {
                                 'Gizi Baik' => 'badge-gizi-baik',
@@ -51,9 +60,9 @@
                         @endphp
                         <span class="badge {{ $badgeClass }}">{{ $p->status_gizi }}</span>
                     </td>
-                    <td>{{ $p->recorder?->name ?? '-' }}</td>
+                    <td data-label="Pencatat">{{ $p->recorder?->name ?? '-' }}</td>
                     @if(auth()->user()->isAdmin())
-                    <td>
+                    <td data-label="Aksi">
                         <div class="d-flex gap-1">
                             <a href="{{ route('admin.pengukuran.edit', $p) }}" class="btn btn-outline-primary btn-sm" title="Edit">
                                 <i class="bi bi-pencil-square"></i>

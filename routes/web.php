@@ -6,16 +6,14 @@ use App\Http\Controllers\KelasController;
 use App\Http\Controllers\SiswaController;
 use App\Http\Controllers\PengukuranFisikController;
 use App\Http\Controllers\PresensiMakanController;
-use App\Http\Controllers\KatalogMenuController;
-use App\Http\Controllers\JadwalMakanController;
 use App\Http\Controllers\RiwayatKesehatanController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\LaporanController;
 use Illuminate\Support\Facades\Route;
 
-// Landing page -> redirect ke login
+// Landing page
 Route::get('/', function () {
-    return redirect()->route('login');
+    return view('landing');
 });
 
 // Fallback dashboard -> redirect sesuai role
@@ -45,12 +43,6 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     // Presensi Makan
     Route::resource('presensi', PresensiMakanController::class)->only(['index', 'create', 'store', 'edit', 'update', 'destroy']);
 
-    // Katalog Menu
-    Route::resource('menu', KatalogMenuController::class);
-
-    // Jadwal Makan
-    Route::resource('jadwal', JadwalMakanController::class)->only(['index', 'create', 'store', 'destroy']);
-
     // Riwayat Kesehatan Siswa
     Route::get('siswa/{siswa}/riwayat-kesehatan', [RiwayatKesehatanController::class, 'create'])->name('riwayat-kesehatan.create');
     Route::post('siswa/{siswa}/riwayat-kesehatan', [RiwayatKesehatanController::class, 'store'])->name('riwayat-kesehatan.store');
@@ -63,6 +55,8 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('laporan/status-gizi', [LaporanController::class, 'statusGizi'])->name('laporan.status-gizi');
     Route::get('laporan/rekap-gizi', [LaporanController::class, 'rekapGizi'])->name('laporan.rekap-gizi');
     Route::get('laporan/presensi-makan', [LaporanController::class, 'presensiMakan'])->name('laporan.presensi-makan');
+    Route::get('laporan/riwayat-presensi-siswa', [LaporanController::class, 'riwayatPresensiSiswa'])->name('laporan.riwayat-presensi-siswa');
+    Route::get('laporan/rekap-presensi', [LaporanController::class, 'rekapPresensi'])->name('laporan.rekap-presensi');
 });
 
 // === GURU ROUTES ===
@@ -79,6 +73,8 @@ Route::middleware(['auth', 'role:guru'])->prefix('guru')->name('guru.')->group(f
     Route::get('laporan', [LaporanController::class, 'index'])->name('laporan.index');
     Route::get('laporan/status-gizi', [LaporanController::class, 'statusGizi'])->name('laporan.status-gizi');
     Route::get('laporan/presensi-makan', [LaporanController::class, 'presensiMakan'])->name('laporan.presensi-makan');
+    Route::get('laporan/riwayat-presensi-siswa', [LaporanController::class, 'riwayatPresensiSiswa'])->name('laporan.riwayat-presensi-siswa');
+    Route::get('laporan/rekap-presensi', [LaporanController::class, 'rekapPresensi'])->name('laporan.rekap-presensi');
 });
 
 // === ORANG TUA ROUTES ===

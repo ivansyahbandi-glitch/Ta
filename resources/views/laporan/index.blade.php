@@ -90,5 +90,59 @@
             </form>
         </div>
     </div>
+
+    {{-- Card: Riwayat Presensi Per Siswa --}}
+    <div class="col-md-4">
+        <div class="chart-card h-100">
+            <div class="text-center mb-3">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:64px;height:64px;background:linear-gradient(135deg,#f3e5f5,#e1bee7);">
+                    <i class="bi bi-person-lines-fill" style="font-size:1.6rem;color:#7b1fa2;"></i>
+                </div>
+                <h6 class="fw-bold mb-1">Riwayat Presensi Siswa</h6>
+                <p class="text-muted small mb-0">Detail presensi harian per siswa (grid)</p>
+            </div>
+            <form action="{{ route($prefix . '.laporan.riwayat-presensi-siswa') }}" method="GET">
+                <div class="mb-2">
+                    <label class="form-label small fw-semibold">Pilih Kelas</label>
+                    <select name="kelas_id" class="form-select form-select-sm" required>
+                        <option value="">-- Pilih Kelas --</option>
+                        @foreach($kelasList as $k)
+                            <option value="{{ $k->id }}">{{ $k->nama_kelas }}</option>
+                        @endforeach
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label small fw-semibold">Bulan</label>
+                    <input type="month" name="bulan" class="form-control form-control-sm" value="{{ date('Y-m') }}" required>
+                </div>
+                <button class="btn btn-sm w-100 text-white" style="background:#7b1fa2;">
+                    <i class="bi bi-printer me-1"></i> Cetak Riwayat
+                </button>
+            </form>
+        </div>
+    </div>
+
+    {{-- Card: Rekap Presensi Seluruh Kelas --}}
+    <div class="col-md-4">
+        <div class="chart-card h-100">
+            <div class="text-center mb-3">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:64px;height:64px;background:linear-gradient(135deg,#e0f2f1,#b2dfdb);">
+                    <i class="bi bi-clipboard2-data" style="font-size:1.6rem;color:#00695c;"></i>
+                </div>
+                <h6 class="fw-bold mb-1">Rekap Presensi Seluruh Kelas</h6>
+                <p class="text-muted small mb-0">Ringkasan presensi makan semua kelas</p>
+            </div>
+            <form action="{{ route($prefix . '.laporan.rekap-presensi') }}" method="GET">
+                <div class="mb-3">
+                    <label class="form-label small fw-semibold">Bulan</label>
+                    <input type="month" name="bulan" class="form-control form-control-sm" value="{{ date('Y-m') }}" required>
+                </div>
+                <button class="btn btn-sm w-100 text-white" style="background:#00695c;">
+                    <i class="bi bi-printer me-1"></i> Cetak Rekapitulasi
+                </button>
+            </form>
+        </div>
+    </div>
+
 </div>
 @endsection

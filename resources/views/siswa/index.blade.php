@@ -33,19 +33,19 @@
 
 <div class="table-card">
     <div class="table-responsive">
-        <table class="table table-hover">
+        <table class="table table-hover table-mobile-cards">
             <thead><tr><th>#</th><th>NISN</th><th>Nama</th><th>Kelas</th><th>JK</th><th>Tgl Lahir</th><th>Orang Tua</th><th>Aksi</th></tr></thead>
             <tbody>
                 @forelse($siswa as $i => $s)
                 <tr>
-                    <td>{{ $siswa->firstItem() + $i }}</td>
-                    <td><code>{{ $s->nisn }}</code></td>
-                    <td><strong>{{ $s->nama_lengkap }}</strong></td>
-                    <td>{{ $s->kelas->nama_kelas }}</td>
-                    <td>{{ $s->jenis_kelamin }}</td>
-                    <td>{{ $s->tanggal_lahir->format('d/m/Y') }}</td>
-                    <td>{{ $s->nama_ortu ?? '-' }}</td>
-                    <td>
+                    <td data-label="#">{{ $siswa->firstItem() + $i }}</td>
+                    <td data-label="NISN"><code>{{ $s->nisn }}</code></td>
+                    <td data-label="Nama"><strong>{{ $s->nama_lengkap }}</strong></td>
+                    <td data-label="Kelas">{{ $s->kelas->nama_kelas }}</td>
+                    <td data-label="JK">{{ $s->jenis_kelamin }}</td>
+                    <td data-label="Tgl Lahir">{{ $s->tanggal_lahir->format('d/m/Y') }}</td>
+                    <td data-label="Orang Tua">{{ $s->nama_ortu ?? '-' }}</td>
+                    <td data-label="Aksi">
                         <a href="{{ route('admin.siswa.show', $s) }}" class="btn btn-info btn-sm"><i class="bi bi-eye"></i></a>
                         <a href="{{ route('admin.siswa.edit', $s) }}" class="btn btn-warning btn-sm"><i class="bi bi-pencil"></i></a>
                         <form action="{{ route('admin.siswa.destroy', $s) }}" method="POST" class="d-inline" onsubmit="return confirm('Hapus siswa ini?')">

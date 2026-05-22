@@ -78,9 +78,9 @@
 
     <div class="page-container">
         <div class="kop-surat">
-            <h2>SD Negeri Sejahtera</h2>
+            <h2>SD Negeri 19 Pedada</h2>
             <h3>Sistem Informasi Gizi Siswa (SI-GIZI)</h3>
-            <p>Jl. Pendidikan No. 1, Kota Bandung, Jawa Barat 40115</p>
+            <p>Jl. Pancasila, Pedada, Kec. Tlk. Keramat, Kabupaten Sambas, Kalimantan Barat 79465</p>
             <p>Telp. (022) 123-4567 | Email: admin@sdsejahtera.sch.id</p>
         </div>
 
@@ -158,7 +158,7 @@
                 <p>NIP. _______________</p>
             </div>
             <div class="ttd-box">
-                <p>Bandung, {{ now()->translatedFormat('d F Y') }}</p>
+                <p>Pedada, {{ now()->translatedFormat('d F Y') }}</p>
                 <p><strong>Admin SI-GIZI</strong></p>
                 <div class="line"></div>
                 <p>{{ auth()->user()->name }}</p>

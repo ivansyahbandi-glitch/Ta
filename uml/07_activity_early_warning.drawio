@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="Activity: Early Warning (Admin + Sistem)" id="act-ew-admin">
+    <mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Activity Diagram: Early Warning (Admin dan Sistem)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=14;strokeColor=none;fillColor=none;" vertex="1" parent="1"><mxGeometry x="160" y="10" width="420" height="30" as="geometry" /></mxCell>
+        <mxCell id="sl1" value="Admin" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="50" width="340" height="870" as="geometry" /></mxCell>
+        <mxCell id="sl2" value="Sistem" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="380" y="50" width="340" height="870" as="geometry" /></mxCell>
+        <mxCell id="st" value="" style="ellipse;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="195" y="80" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="a1" value="Buka Dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="140" y="140" width="140" height="40" as="geometry" /></mxCell>
+        <mxCell id="s1" value="Ambil Data 3&#xa;Pengukuran Terakhir&#xa;Setiap Siswa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="475" y="140" width="160" height="50" as="geometry" /></mxCell>
+        <mxCell id="s2" value="Cek Tren BB&#xa;Turun Berturut?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="495" y="220" width="120" height="60" as="geometry" /></mxCell>
+        <mxCell id="s3" value="Tandai: Risiko&#xa;Gizi Kurang/Buruk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="475" y="310" width="160" height="40" as="geometry" /></mxCell>
+        <mxCell id="s4" value="Cek Tren BB&#xa;Naik Signifikan&#xa;(>= 2kg)?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="495" y="380" width="120" height="70" as="geometry" /></mxCell>
+        <mxCell id="s5" value="Tandai: Risiko&#xa;Obesitas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="475" y="480" width="160" height="40" as="geometry" /></mxCell>
+        <mxCell id="s6" value="Cek Status Gizi&#xa;Berisiko?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="495" y="550" width="120" height="60" as="geometry" /></mxCell>
+        <mxCell id="s7" value="Tandai: Status&#xa;Perlu Perhatian" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="475" y="640" width="160" height="40" as="geometry" /></mxCell>
+        <mxCell id="s8" value="Tampilkan Tabel&#xa;Early Warning&#xa;di Dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="475" y="720" width="160" height="50" as="geometry" /></mxCell>
+        <mxCell id="a2" value="Review Daftar&#xa;Siswa Berisiko" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="140" y="730" width="140" height="40" as="geometry" /></mxCell>
+        <mxCell id="a3" value="Tindak Lanjut" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="140" y="800" width="140" height="40" as="geometry" /></mxCell>
+        <mxCell id="en" value="" style="ellipse;shape=doubleCircle;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="195" y="870" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="st" target="a1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="a1" target="s1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s1" target="s2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Ya" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Tidak" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s2" target="s4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s3" target="s8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Ya" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s4" target="s5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Tidak" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s4" target="s6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s5" target="s8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Ya" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s6" target="s7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="Tidak" style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s6" target="s8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s7" target="s8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="s8" target="a2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="a2" target="a3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell style="endArrow=open;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="a3" target="en"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

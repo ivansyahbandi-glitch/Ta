@@ -206,6 +206,48 @@
                 display: block;
             }
             .main-content { margin-left: 0; }
+            .content-area { padding: 15px; }
+
+            /* Table → Card on mobile */
+            .table-mobile-cards thead { display: none; }
+            .table-mobile-cards tbody tr {
+                display: block;
+                background: #fff;
+                border: 1px solid #e8e8e8;
+                border-radius: 12px;
+                padding: 14px 16px;
+                margin-bottom: 12px;
+                box-shadow: 0 2px 8px rgba(0,0,0,.05);
+            }
+            .table-mobile-cards tbody tr:hover {
+                box-shadow: 0 4px 14px rgba(0,0,0,.1);
+            }
+            .table-mobile-cards td {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px 0 !important;
+                border: none !important;
+                font-size: .88rem;
+            }
+            .table-mobile-cards td::before {
+                content: attr(data-label);
+                font-weight: 600;
+                color: #1a237e;
+                font-size: .8rem;
+                margin-right: 12px;
+                flex-shrink: 0;
+            }
+            .table-mobile-cards td:last-child {
+                border-bottom: none !important;
+                padding-bottom: 0 !important;
+            }
+            .table-mobile-cards td:first-child {
+                padding-top: 0 !important;
+            }
+            .table-responsive:has(.table-mobile-cards) {
+                overflow: visible !important;
+            }
         }
     </style>
     @stack('styles')
@@ -228,12 +270,6 @@
                 </a>
                 <a href="{{ route('admin.siswa.index') }}" class="nav-link {{ request()->routeIs('admin.siswa.*') ? 'active' : '' }}">
                     <i class="bi bi-people"></i> Data Siswa
-                </a>
-                <a href="{{ route('admin.menu.index') }}" class="nav-link {{ request()->routeIs('admin.menu.*') ? 'active' : '' }}">
-                    <i class="bi bi-book"></i> Katalog Menu
-                </a>
-                <a href="{{ route('admin.jadwal.index') }}" class="nav-link {{ request()->routeIs('admin.jadwal.*') ? 'active' : '' }}">
-                    <i class="bi bi-calendar-week"></i> Jadwal Makan
                 </a>
                 <div class="nav-section">Monitoring</div>
                 <a href="{{ route('admin.pengukuran.index') }}" class="nav-link {{ request()->routeIs('admin.pengukuran.*') ? 'active' : '' }}">

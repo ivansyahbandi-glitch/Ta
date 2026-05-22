@@ -1,237 +1,204 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net" version="22.0.0">
-  <diagram name="Class Diagram SI-GIZI" id="class-diagram">
-    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+  <diagram name="Class Diagram SI-GIZI" id="cd">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        
-        <!-- TITLE -->
-        <mxCell id="title" value="SI-GIZI - Class Diagram / ERD" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=18;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="520" y="10" width="300" height="30" as="geometry" />
+
+        <!-- ========== USER ========== -->
+        <mxCell id="c1" value="User" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="50" width="230" height="220" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: User -->
-        <mxCell id="c1" value="User" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="40" y="60" width="180" height="170" as="geometry" />
+        <mxCell id="c1a" value="- id: bigint&#xa;- name: string&#xa;- email: string&#xa;- password: string&#xa;- role: enum(admin,guru,ortu)&#xa;- referensi_id: bigint|null" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c1">
+          <mxGeometry y="26" width="230" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="c1a" value="+ id: bigint (PK)&#xa;+ name: varchar&#xa;+ email: varchar [unique]&#xa;+ password: varchar&#xa;+ role: enum(admin,guru,ortu)&#xa;+ referensi_id: bigint" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c1">
-          <mxGeometry y="26" width="180" height="90" as="geometry" />
+        <mxCell id="c1l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c1">
+          <mxGeometry y="126" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c1s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c1">
-          <mxGeometry y="116" width="180" height="8" as="geometry" />
+        <mxCell id="c1m" value="+ isAdmin(): bool&#xa;+ isGuru(): bool&#xa;+ isOrtu(): bool&#xa;+ siswa(): BelongsTo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c1">
+          <mxGeometry y="134" width="230" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="c1m" value="+ login()&#xa;+ logout()&#xa;+ hasRole(): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c1">
-          <mxGeometry y="124" width="180" height="46" as="geometry" />
+
+        <!-- ========== KELAS ========== -->
+        <mxCell id="c2" value="Kelas" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="50" width="220" height="140" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: Kelas -->
-        <mxCell id="c2" value="Kelas" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="280" y="60" width="180" height="140" as="geometry" />
+        <mxCell id="c2a" value="- id: bigint&#xa;- nama_kelas: string(20)&#xa;- wali_kelas: string(100)&#xa;- tahun_ajaran: string(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c2">
+          <mxGeometry y="26" width="220" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="c2a" value="+ id: bigint (PK)&#xa;+ nama_kelas: varchar&#xa;+ wali_kelas: varchar&#xa;+ tahun_ajaran: varchar" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c2">
-          <mxGeometry y="26" width="180" height="60" as="geometry" />
+        <mxCell id="c2l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c2">
+          <mxGeometry y="90" width="220" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c2s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c2">
-          <mxGeometry y="86" width="180" height="8" as="geometry" />
+        <mxCell id="c2m" value="+ siswa(): HasMany" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c2">
+          <mxGeometry y="98" width="220" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="c2m" value="+ siswa(): HasMany&#xa;+ getJumlahSiswa(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c2">
-          <mxGeometry y="94" width="180" height="46" as="geometry" />
+
+        <!-- ========== SISWA ========== -->
+        <mxCell id="c3" value="Siswa" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="580" y="40" width="240" height="310" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: Siswa -->
-        <mxCell id="c3" value="Siswa" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="520" y="60" width="200" height="190" as="geometry" />
+        <mxCell id="c3a" value="- id: bigint&#xa;- kelas_id: bigint FK&#xa;- nisn: string&#xa;- nama_lengkap: string&#xa;- tanggal_lahir: date&#xa;- jenis_kelamin: enum(L,P)&#xa;- nama_ortu: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c3">
+          <mxGeometry y="26" width="240" height="114" as="geometry" />
         </mxCell>
-        <mxCell id="c3a" value="+ id: bigint (PK)&#xa;+ kelas_id: bigint (FK)&#xa;+ nisn: varchar [unique]&#xa;+ nama_lengkap: varchar&#xa;+ tanggal_lahir: date&#xa;+ jenis_kelamin: enum(L,P)&#xa;+ nama_ortu: varchar" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c3">
-          <mxGeometry y="26" width="200" height="100" as="geometry" />
+        <mxCell id="c3l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c3">
+          <mxGeometry y="140" width="240" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c3s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c3">
-          <mxGeometry y="126" width="200" height="8" as="geometry" />
+        <mxCell id="c3m" value="+ kelas(): BelongsTo&#xa;+ pengukuranFisik(): HasMany&#xa;+ pengukuranTerakhir(): HasOne&#xa;+ presensiMakan(): HasMany&#xa;+ riwayatKesehatan(): HasOne&#xa;+ getUsiaInBulan(): int&#xa;+ getUsiaTahunAttribute(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c3">
+          <mxGeometry y="148" width="240" height="114" as="geometry" />
         </mxCell>
-        <mxCell id="c3m" value="+ kelas(): BelongsTo&#xa;+ riwayatKesehatan(): HasOne&#xa;+ pengukuranFisik(): HasMany&#xa;+ presensiMakan(): HasMany" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c3">
-          <mxGeometry y="134" width="200" height="56" as="geometry" />
+
+        <!-- ========== PENGUKURAN FISIK ========== -->
+        <mxCell id="c4" value="PengukuranFisik" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="880" y="40" width="230" height="270" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: RiwayatKesehatan -->
-        <mxCell id="c4" value="RiwayatKesehatan" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="780" y="60" width="180" height="150" as="geometry" />
+        <mxCell id="c4a" value="- id: bigint&#xa;- siswa_id: bigint FK&#xa;- tgl_ukur: date&#xa;- tinggi_badan: decimal(5,2)&#xa;- berat_badan: decimal(5,2)&#xa;- imt: decimal(5,2)&#xa;- status_gizi: string(50)&#xa;- z_score: decimal(5,2)&#xa;- recorded_by: bigint FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c4">
+          <mxGeometry y="26" width="230" height="144" as="geometry" />
         </mxCell>
-        <mxCell id="c4a" value="+ id: bigint (PK)&#xa;+ siswa_id: bigint (FK)&#xa;+ alergi_makanan: text&#xa;+ pantangan: text&#xa;+ catatan_medis: text" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c4">
-          <mxGeometry y="26" width="180" height="70" as="geometry" />
+        <mxCell id="c4l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c4">
+          <mxGeometry y="170" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c4s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c4">
-          <mxGeometry y="96" width="180" height="8" as="geometry" />
+        <mxCell id="c4m" value="+ siswa(): BelongsTo&#xa;+ recorder(): BelongsTo&#xa;+ hitungIMT(bb, tb): float" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c4">
+          <mxGeometry y="178" width="230" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="c4m" value="+ siswa(): BelongsTo&#xa;+ hasAlergi(bahan): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c4">
-          <mxGeometry y="104" width="180" height="46" as="geometry" />
+
+        <!-- ========== PRESENSI MAKAN ========== -->
+        <mxCell id="c5" value="PresensiMakan" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="880" y="370" width="230" height="250" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: KatalogMenu -->
-        <mxCell id="c5" value="KatalogMenu" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1020" y="60" width="180" height="150" as="geometry" />
+        <mxCell id="c5a" value="- id: bigint&#xa;- siswa_id: bigint FK&#xa;- nama_menu: string(100)&#xa;- alergen: string(255)&#xa;- tanggal: date&#xa;- status_makan: enum&#xa;- keterangan: text&#xa;- recorded_by: bigint FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c5">
+          <mxGeometry y="26" width="230" height="130" as="geometry" />
         </mxCell>
-        <mxCell id="c5a" value="+ id: bigint (PK)&#xa;+ nama_menu: varchar&#xa;+ deskripsi: text&#xa;+ kalori: int&#xa;+ protein: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c5">
-          <mxGeometry y="26" width="180" height="70" as="geometry" />
+        <mxCell id="c5l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c5">
+          <mxGeometry y="156" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c5s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c5">
-          <mxGeometry y="96" width="180" height="8" as="geometry" />
+        <mxCell id="c5m" value="+ siswa(): BelongsTo&#xa;+ recorder(): BelongsTo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c5">
+          <mxGeometry y="164" width="230" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="c5m" value="+ jadwalMakan(): HasMany&#xa;+ getPopularity(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c5">
-          <mxGeometry y="104" width="180" height="46" as="geometry" />
+
+        <!-- ========== RIWAYAT KESEHATAN ========== -->
+        <mxCell id="c6" value="RiwayatKesehatan" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="580" y="410" width="230" height="190" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: StandarGizi -->
-        <mxCell id="c6" value="StandarGizi" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="40" y="280" width="180" height="150" as="geometry" />
+        <mxCell id="c6a" value="- id: bigint&#xa;- siswa_id: bigint FK&#xa;- alergi_makanan: text&#xa;- riwayat_penyakit: text&#xa;- catatan_khusus: text" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c6">
+          <mxGeometry y="26" width="230" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="c6a" value="+ id: bigint (PK)&#xa;+ jenis_kelamin: enum(L,P)&#xa;+ usia_bulan: int&#xa;+ median_bb: decimal&#xa;+ sd_minus_2: decimal&#xa;+ sd_plus_2: decimal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c6">
-          <mxGeometry y="26" width="180" height="80" as="geometry" />
+        <mxCell id="c6l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c6">
+          <mxGeometry y="110" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c6s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c6">
-          <mxGeometry y="106" width="180" height="8" as="geometry" />
+        <mxCell id="c6m" value="+ siswa(): BelongsTo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c6">
+          <mxGeometry y="118" width="230" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="c6m" value="+ getStatusGizi(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c6">
-          <mxGeometry y="114" width="180" height="36" as="geometry" />
+
+        <!-- ========== STANDAR GIZI ========== -->
+        <mxCell id="c7" value="StandarGizi" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="410" width="230" height="250" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: JadwalMakan -->
-        <mxCell id="c7" value="JadwalMakan" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="280" y="280" width="180" height="170" as="geometry" />
+        <mxCell id="c7a" value="- id: bigint&#xa;- jenis_kelamin: enum(L,P)&#xa;- usia_bulan: int&#xa;- indeks: string&#xa;- median: decimal&#xa;- minus1sd: decimal&#xa;- minus2sd: decimal&#xa;- minus3sd: decimal&#xa;- plus1sd: decimal&#xa;- plus2sd: decimal&#xa;- plus3sd: decimal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c7">
+          <mxGeometry y="26" width="230" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="c7a" value="+ id: bigint (PK)&#xa;+ tanggal: date&#xa;+ menu_id: bigint (FK)&#xa;+ jenis_waktu: enum&#xa;+ status_distribusi: enum" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c7">
-          <mxGeometry y="26" width="180" height="80" as="geometry" />
+        <mxCell id="c7l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="c7">
+          <mxGeometry y="186" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c7s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c7">
-          <mxGeometry y="106" width="180" height="8" as="geometry" />
+        <mxCell id="c7m" value="+ tentukanStatusGizi(imt, usia, jk): array" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c7">
+          <mxGeometry y="194" width="230" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="c7m" value="+ menu(): BelongsTo&#xa;+ presensiMakan(): HasMany&#xa;+ checkAlergi(): Collection" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c7">
-          <mxGeometry y="114" width="180" height="56" as="geometry" />
+
+        <!-- ========== CONTROLLERS ========== -->
+        <mxCell id="cc1" value="KelasController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="700" width="230" height="180" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: PresensiMakan -->
-        <mxCell id="c8" value="PresensiMakan" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="520" y="280" width="200" height="170" as="geometry" />
+        <mxCell id="cc1l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc1">
+          <mxGeometry y="26" width="230" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c8a" value="+ id: bigint (PK)&#xa;+ jadwal_id: bigint (FK)&#xa;+ siswa_id: bigint (FK)&#xa;+ waktu_ambil: datetime&#xa;+ status_makan: enum&#xa;+ keterangan: text" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c8">
-          <mxGeometry y="26" width="200" height="90" as="geometry" />
+        <mxCell id="cc1m" value="+ index()&#xa;+ create()&#xa;+ store(request)&#xa;+ edit(kelas)&#xa;+ update(request, kelas)&#xa;+ destroy(kelas)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc1">
+          <mxGeometry y="34" width="230" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="c8s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c8">
-          <mxGeometry y="116" width="200" height="8" as="geometry" />
+
+        <mxCell id="cc2" value="SiswaController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="280" y="700" width="230" height="195" as="geometry" />
         </mxCell>
-        <mxCell id="c8m" value="+ jadwal(): BelongsTo&#xa;+ siswa(): BelongsTo" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c8">
-          <mxGeometry y="124" width="200" height="46" as="geometry" />
+        <mxCell id="cc2l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc2">
+          <mxGeometry y="26" width="230" height="8" as="geometry" />
         </mxCell>
-        
-        <!-- CLASS: PengukuranFisik -->
-        <mxCell id="c9" value="PengukuranFisik" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="780" y="280" width="180" height="170" as="geometry" />
+        <mxCell id="cc2m" value="+ index(request)&#xa;+ create()&#xa;+ store(request)&#xa;+ show(siswa)&#xa;+ edit(siswa)&#xa;+ update(request, siswa)&#xa;+ destroy(siswa)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc2">
+          <mxGeometry y="34" width="230" height="115" as="geometry" />
         </mxCell>
-        <mxCell id="c9a" value="+ id: bigint (PK)&#xa;+ siswa_id: bigint (FK)&#xa;+ tgl_ukur: date&#xa;+ tinggi_badan: decimal&#xa;+ berat_badan: decimal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c9">
-          <mxGeometry y="26" width="180" height="70" as="geometry" />
+
+        <mxCell id="cc3" value="PengukuranFisikController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="700" width="240" height="210" as="geometry" />
         </mxCell>
-        <mxCell id="c9s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c9">
-          <mxGeometry y="96" width="180" height="8" as="geometry" />
+        <mxCell id="cc3l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc3">
+          <mxGeometry y="26" width="240" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="c9m" value="+ siswa(): BelongsTo&#xa;+ hitungIMT(): decimal&#xa;+ getStatusGizi(): string&#xa;+ isWarning(): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="c9">
-          <mxGeometry y="104" width="180" height="66" as="geometry" />
+        <mxCell id="cc3m" value="+ index(request)&#xa;+ create()&#xa;+ getSiswaByKelas(request)&#xa;+ store(request)&#xa;+ edit(pengukuran)&#xa;+ update(request, pengukuran)&#xa;+ destroy(pengukuran)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc3">
+          <mxGeometry y="34" width="240" height="115" as="geometry" />
         </mxCell>
-        
-        <!-- RELATIONSHIPS -->
-        <!-- Kelas 1--* Siswa -->
-        <mxCell id="r1" value="1                    *" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="460" y="130" as="sourcePoint" />
-            <mxPoint x="520" y="130" as="targetPoint" />
-          </mxGeometry>
+
+        <mxCell id="cc4" value="PresensiMakanController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="810" y="700" width="240" height="195" as="geometry" />
         </mxCell>
-        
-        <!-- Siswa 1--1 RiwayatKesehatan -->
-        <mxCell id="r2" value="1                 0..1" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="720" y="130" as="sourcePoint" />
-            <mxPoint x="780" y="130" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="cc4l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc4">
+          <mxGeometry y="26" width="240" height="8" as="geometry" />
         </mxCell>
-        
-        <!-- Siswa 1--* PengukuranFisik -->
-        <mxCell id="r3" value="" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="620" y="250" as="sourcePoint" />
-            <mxPoint x="870" y="280" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="620" y="265" />
-              <mxPoint x="870" y="265" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="cc4m" value="+ index(request)&#xa;+ create()&#xa;+ store(request)&#xa;+ edit(presensi)&#xa;+ update(request, presensi)&#xa;+ destroy(presensi)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc4">
+          <mxGeometry y="34" width="240" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="r3a" value="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="610" y="248" width="20" height="20" as="geometry" />
+
+        <mxCell id="cc5" value="DashboardController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="950" width="230" height="130" as="geometry" />
         </mxCell>
-        <mxCell id="r3b" value="*" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="860" y="248" width="20" height="20" as="geometry" />
+        <mxCell id="cc5l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc5">
+          <mxGeometry y="26" width="230" height="8" as="geometry" />
         </mxCell>
-        
-        <!-- Siswa 1--* PresensiMakan -->
-        <mxCell id="r4" value="" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="620" y="250" as="sourcePoint" />
-            <mxPoint x="620" y="280" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="cc5m" value="+ admin()&#xa;+ guru()&#xa;+ ortu()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc5">
+          <mxGeometry y="34" width="230" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="r4a" value="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="595" y="248" width="20" height="20" as="geometry" />
+
+        <mxCell id="cc6" value="LaporanController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="280" y="950" width="240" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="r4b" value="*" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="625" y="263" width="20" height="20" as="geometry" />
+        <mxCell id="cc6l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc6">
+          <mxGeometry y="26" width="240" height="8" as="geometry" />
         </mxCell>
-        
-        <!-- KatalogMenu 1--* JadwalMakan -->
-        <mxCell id="r5" value="" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1110" y="210" as="sourcePoint" />
-            <mxPoint x="370" y="280" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="1110" y="240" />
-              <mxPoint x="370" y="240" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="cc6m" value="+ index()&#xa;+ statusGizi(request)&#xa;+ rekapGizi(request)&#xa;+ presensiMakan(request)&#xa;+ riwayatPresensiSiswa(request)&#xa;+ rekapPresensi(request)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc6">
+          <mxGeometry y="34" width="240" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="r5a" value="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="1095" y="210" width="20" height="20" as="geometry" />
+
+        <mxCell id="cc7" value="UserController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="550" y="950" width="230" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="r5b" value="*" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="360" y="255" width="20" height="20" as="geometry" />
+        <mxCell id="cc7l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc7">
+          <mxGeometry y="26" width="230" height="8" as="geometry" />
         </mxCell>
-        
-        <!-- JadwalMakan 1--* PresensiMakan -->
-        <mxCell id="r6" value="1                    *" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;strokeColor=#000000;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="460" y="365" as="sourcePoint" />
-            <mxPoint x="520" y="365" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="cc7m" value="+ index(request)&#xa;+ create()&#xa;+ store(request)&#xa;+ edit(user)&#xa;+ update(request, user)&#xa;+ destroy(user)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc7">
+          <mxGeometry y="34" width="230" height="100" as="geometry" />
         </mxCell>
-        
-        <!-- LEGEND -->
-        <mxCell id="legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="40" y="480" width="200" height="100" as="geometry" />
+
+        <mxCell id="cc8" value="RiwayatKesehatanController" style="swimlane;fontStyle=1;align=center;startSize=26;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="810" y="950" width="250" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="lt" value="LEGEND" style="text;html=1;align=center;fontStyle=1;fontSize=11;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="110" y="485" width="60" height="20" as="geometry" />
+        <mxCell id="cc8l" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;rotatable=0;points=[];portConstraint=eastwest;" vertex="1" parent="cc8">
+          <mxGeometry y="26" width="250" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="l1" value="PK = Primary Key" style="text;html=1;align=left;fontSize=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="50" y="510" width="100" height="15" as="geometry" />
+        <mxCell id="cc8m" value="+ create(siswa)&#xa;+ store(request, siswa)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cc8">
+          <mxGeometry y="34" width="250" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="l2" value="FK = Foreign Key" style="text;html=1;align=left;fontSize=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="50" y="525" width="100" height="15" as="geometry" />
-        </mxCell>
-        <mxCell id="l3" value="---- = Composition (1:N)" style="text;html=1;align=left;fontSize=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="50" y="540" width="140" height="15" as="geometry" />
-        </mxCell>
-        <mxCell id="l4" value="[unique] = Nilai unik" style="text;html=1;align=left;fontSize=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="50" y="555" width="100" height="15" as="geometry" />
-        </mxCell>
-        
+
+        <!-- ========== RELATIONSHIPS ========== -->
+        <mxCell id="r1" value="1..*" style="endArrow=open;endFill=0;endSize=12;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c2" target="c3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r2" value="1..*" style="endArrow=open;endFill=0;endSize=12;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c3" target="c4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r3" value="1..*" style="endArrow=open;endFill=0;endSize=12;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c3" target="c5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r4" value="1..1" style="endArrow=open;endFill=0;endSize=12;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c3" target="c6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r5" value="recorded_by" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c4" target="c1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r6" value="recorded_by" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c5" target="c1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="r7" value="referensi_id" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="c1" target="c3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <!-- Controller dependencies -->
+        <mxCell id="d1" value="" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="cc1" target="c2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d2" value="" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="cc2" target="c3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d3" value="" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="cc3" target="c4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d4" value="" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="cc4" target="c5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d5" value="" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="cc7" target="c1"><mxGeometry relative="1" as="geometry" /></mxCell>
       </root>
     </mxGraphModel>
   </diagram>

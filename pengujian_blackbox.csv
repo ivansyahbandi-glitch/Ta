@@ -1,0 +1,61 @@
+No,Modul,Skenario Pengujian,Input,Hasil yang Diharapkan,Hasil,Status
+1,Login,Login dengan data valid (Admin),Email & password admin yang benar,Redirect ke Dashboard Admin,Sesuai,Valid
+2,Login,Login dengan data valid (Guru),Email & password guru yang benar,Redirect ke Dashboard Guru,Sesuai,Valid
+3,Login,Login dengan data valid (Ortu),Email & password ortu yang benar,Redirect ke Dashboard Orang Tua,Sesuai,Valid
+4,Login,Login dengan password salah,Email benar - password salah,Menampilkan pesan error kredensial tidak valid,Sesuai,Valid
+5,Login,Login dengan email tidak terdaftar,Email tidak terdaftar,Menampilkan pesan error validasi,Sesuai,Valid
+6,Login,Login dengan field kosong,Email & password kosong,Menampilkan pesan validasi field wajib diisi,Sesuai,Valid
+7,Dashboard,Tampilkan statistik gizi (Admin),Buka dashboard admin,Menampilkan total siswa - kelas - dan distribusi status gizi,Sesuai,Valid
+8,Dashboard,Tampilkan grafik tren gizi,Buka dashboard admin,Menampilkan grafik tren 6 bulan terakhir,Sesuai,Valid
+9,Dashboard,Tampilkan early warning,Buka dashboard admin,Menampilkan tabel siswa berisiko (BB turun/naik/status buruk),Sesuai,Valid
+10,Dashboard,Dashboard guru tampil presensi sendiri,Login sebagai guru - buka dashboard,Menampilkan jumlah presensi yang diinput oleh guru tersebut,Sesuai,Valid
+11,Dashboard,Dashboard ortu tampil data anak,Login sebagai ortu,Menampilkan status gizi - grafik pertumbuhan - dan riwayat makan anak,Sesuai,Valid
+12,Dashboard,Dashboard ortu tanpa anak terhubung,Login ortu tanpa referensi_id,Menampilkan pesan Data siswa belum terhubung,Sesuai,Valid
+13,Data Kelas,Tambah kelas baru,Nama kelas - wali kelas - tahun ajaran,Data kelas tersimpan dan tampil di tabel,Sesuai,Valid
+14,Data Kelas,Tambah kelas tanpa nama,Nama kelas kosong,Menampilkan pesan validasi,Sesuai,Valid
+15,Data Kelas,Edit data kelas,Ubah nama kelas,Data kelas berhasil diperbarui,Sesuai,Valid
+16,Data Kelas,Hapus kelas tanpa siswa,Klik hapus pada kelas kosong,Kelas berhasil dihapus,Sesuai,Valid
+17,Data Kelas,Hapus kelas yang memiliki siswa,Klik hapus pada kelas berisi siswa,Menampilkan pesan error Kelas tidak bisa dihapus,Sesuai,Valid
+18,Data Siswa,Tambah siswa baru,NISN - nama - tgl lahir - JK - kelas - nama ortu,Data siswa tersimpan,Sesuai,Valid
+19,Data Siswa,Tambah siswa dengan NISN duplikat,NISN yang sudah ada,Menampilkan pesan error validasi unik,Sesuai,Valid
+20,Data Siswa,Cari siswa berdasarkan nama,Ketik nama di kolom pencarian,Menampilkan siswa yang sesuai,Sesuai,Valid
+21,Data Siswa,Cari siswa berdasarkan NISN,Ketik NISN di kolom pencarian,Menampilkan siswa yang sesuai,Sesuai,Valid
+22,Data Siswa,Filter siswa berdasarkan kelas,Pilih kelas dari dropdown,Menampilkan siswa di kelas tersebut,Sesuai,Valid
+23,Data Siswa,Lihat detail siswa,Klik tombol detail,Menampilkan riwayat pengukuran - presensi - dan kesehatan,Sesuai,Valid
+24,Data Siswa,Hapus data siswa,Klik hapus dan konfirmasi,Data siswa dan relasi terhapus (cascade),Sesuai,Valid
+25,Pengukuran Fisik,Input pengukuran valid,Siswa - tanggal - TB: 120cm - BB: 25kg,IMT dihitung otomatis - status gizi ditentukan,Sesuai,Valid
+26,Pengukuran Fisik,Input TB di luar range,TB: 30cm (di bawah min 50),Menampilkan pesan validasi,Sesuai,Valid
+27,Pengukuran Fisik,Input BB di luar range,BB: 200kg (di atas max 150),Menampilkan pesan validasi,Sesuai,Valid
+28,Pengukuran Fisik,Input tanggal masa depan,Tanggal setelah hari ini,Menampilkan pesan validasi before_or_equal:today,Sesuai,Valid
+29,Pengukuran Fisik,Hitung IMT otomatis,TB: 120 - BB: 30,IMT = 30/(1.2^2) = 20.83,Sesuai,Valid
+30,Pengukuran Fisik,Status gizi otomatis (WHO),IMT siswa dibandingkan standar,Status gizi sesuai tabel WHO IMT/U,Sesuai,Valid
+31,Pengukuran Fisik,Filter berdasarkan bulan,Pilih bulan dari date picker,Menampilkan data pengukuran bulan tersebut,Sesuai,Valid
+32,Pengukuran Fisik,Filter berdasarkan kelas,Pilih kelas dari dropdown,Menampilkan data siswa kelas tersebut,Sesuai,Valid
+33,Pengukuran Fisik,Cari berdasarkan nama/NISN,Ketik nama atau NISN,Menampilkan data yang sesuai,Sesuai,Valid
+34,Pengukuran Fisik,Edit pengukuran,Ubah TB/BB,IMT dan status gizi dihitung ulang,Sesuai,Valid
+35,Presensi Makan,Input presensi massal,Kelas - tanggal - menu - status per siswa,Presensi tersimpan untuk semua siswa,Sesuai,Valid
+36,Presensi Makan,Input presensi tanggal sama,Kelas dan tanggal yang sudah ada,Data diupdate (updateOrCreate) - tidak duplikat,Sesuai,Valid
+37,Presensi Makan,Deteksi alergi siswa,Menu mengandung alergen kacang,Siswa dengan alergi kacang ditandai warning,Sesuai,Valid
+38,Presensi Makan,Input tanpa memilih kelas,Kelas kosong,Menampilkan pesan validasi,Sesuai,Valid
+39,Presensi Makan,Filter berdasarkan tanggal,Pilih tanggal dari date picker,Menampilkan presensi tanggal tersebut,Sesuai,Valid
+40,Presensi Makan,Filter berdasarkan kelas,Pilih kelas dari dropdown,Menampilkan presensi kelas tersebut,Sesuai,Valid
+41,Presensi Makan,Cari berdasarkan nama/NISN,Ketik nama atau NISN,Menampilkan data yang sesuai,Sesuai,Valid
+42,Presensi Makan,Default tampil hari ini,Buka halaman tanpa filter,Menampilkan presensi hari ini,Sesuai,Valid
+43,Laporan,Cetak laporan status gizi per kelas,Pilih kelas dan bulan,Menampilkan tabel status gizi per siswa,Sesuai,Valid
+44,Laporan,Cetak rekap gizi seluruh sekolah,Pilih bulan,Menampilkan rekapitulasi per kelas,Sesuai,Valid
+45,Laporan,Cetak laporan presensi per kelas,Pilih kelas dan bulan,Menampilkan rekap harian dengan daftar menu,Sesuai,Valid
+46,Laporan,Cetak riwayat presensi per siswa,Pilih kelas dan bulan,Menampilkan grid harian per siswa,Sesuai,Valid
+47,Laporan,Cetak rekap presensi seluruh kelas,Pilih bulan,Menampilkan rekap presensi per kelas,Sesuai,Valid
+48,Laporan,Laporan bulan tanpa data,Pilih bulan tanpa pengukuran,Menampilkan tabel kosong tanpa error,Sesuai,Valid
+49,Manajemen Pengguna,Tambah user admin,Nama - email - password - role: admin,User admin berhasil dibuat,Sesuai,Valid
+50,Manajemen Pengguna,Tambah user ortu dengan link siswa,Role: ortu - pilih siswa,User terhubung ke siswa via referensi_id,Sesuai,Valid
+51,Manajemen Pengguna,Tambah user dengan email duplikat,Email yang sudah ada,Menampilkan pesan error email sudah digunakan,Sesuai,Valid
+52,Manajemen Pengguna,Edit user tanpa ubah password,Ubah nama - password kosong,Nama diupdate - password tetap,Sesuai,Valid
+53,Manajemen Pengguna,Hapus user lain,Klik hapus pada user lain,User berhasil dihapus,Sesuai,Valid
+54,Manajemen Pengguna,Hapus akun sendiri,Klik hapus pada akun yang sedang login,Menampilkan pesan error Tidak bisa menghapus akun sendiri,Sesuai,Valid
+55,Manajemen Pengguna,Filter user berdasarkan role,Pilih role dari dropdown,Menampilkan user dengan role tersebut,Sesuai,Valid
+56,Early Warning,Deteksi BB turun berturut,Siswa dengan BB: 30 - 28 - 26,Muncul warning BB Turun di dashboard,Sesuai,Valid
+57,Early Warning,Deteksi risiko obesitas,Siswa dengan BB naik >= 2kg dalam 3 pengukuran,Muncul warning Risiko Obesitas,Sesuai,Valid
+58,Early Warning,Deteksi status gizi buruk,Siswa dengan status Gizi Buruk,Muncul warning meski tren BB tidak memenuhi kriteria,Sesuai,Valid
+59,Early Warning,Siswa tanpa pengukuran,Siswa baru tanpa data pengukuran,Tidak muncul di early warning (tanpa error),Sesuai,Valid
+60,Early Warning,Siswa dengan BB normal stabil,BB stabil 3 bulan berturut,Tidak muncul di early warning,Sesuai,Valid

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="ERD SI-GIZI" id="erd-sigizi">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="Entity Relationship Diagram: SI-GIZI" style="text;html=1;align=center;fontStyle=1;fontSize=16;strokeColor=none;fillColor=none;" vertex="1" parent="1"><mxGeometry x="450" y="10" width="400" height="30" as="geometry" />
+        </mxCell>
+        <!-- users -->
+        <mxCell id="e1" value="&lt;b&gt;users&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;name: varchar&lt;br&gt;email: varchar&lt;br&gt;password: varchar&lt;br&gt;role: enum(admin,guru,ortu)&lt;br&gt;referensi_id: bigint FK|null" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="40" y="60" width="200" height="160" as="geometry" /></mxCell>
+        <!-- kelas -->
+        <mxCell id="e2" value="&lt;b&gt;kelas&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;nama_kelas: varchar&lt;br&gt;tingkat: int" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="60" width="180" height="110" as="geometry" /></mxCell>
+        <!-- siswa -->
+        <mxCell id="e3" value="&lt;b&gt;siswa&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;kelas_id: bigint FK&lt;br&gt;nisn: varchar&lt;br&gt;nama_lengkap: varchar&lt;br&gt;tanggal_lahir: date&lt;br&gt;jenis_kelamin: enum(L,P)&lt;br&gt;nama_ortu: varchar" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="580" y="50" width="200" height="180" as="geometry" /></mxCell>
+        <!-- pengukuran_fisik -->
+        <mxCell id="e4" value="&lt;b&gt;pengukuran_fisik&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;siswa_id: bigint FK&lt;br&gt;tgl_ukur: date&lt;br&gt;tinggi_badan: decimal(5,2)&lt;br&gt;berat_badan: decimal(5,2)&lt;br&gt;imt: decimal(5,2)&lt;br&gt;status_gizi: varchar(50)&lt;br&gt;z_score: decimal(5,2)&lt;br&gt;recorded_by: bigint FK" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="860" y="50" width="210" height="220" as="geometry" /></mxCell>
+        <!-- presensi_makan -->
+        <mxCell id="e5" value="&lt;b&gt;presensi_makan&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;siswa_id: bigint FK&lt;br&gt;nama_menu: varchar(100)&lt;br&gt;alergen: varchar(255)&lt;br&gt;tanggal: date&lt;br&gt;status_makan: enum&lt;br&gt;keterangan: text&lt;br&gt;recorded_by: bigint FK" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="860" y="340" width="210" height="210" as="geometry" /></mxCell>
+        <!-- riwayat_kesehatan -->
+        <mxCell id="e6" value="&lt;b&gt;riwayat_kesehatan&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;siswa_id: bigint FK&lt;br&gt;alergi_makanan: text&lt;br&gt;penyakit_bawaan: text&lt;br&gt;catatan_khusus: text" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="580" y="340" width="200" height="150" as="geometry" /></mxCell>
+        <!-- standar_gizi -->
+        <mxCell id="e7" value="&lt;b&gt;standar_gizi&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt;: bigint PK&lt;br&gt;jenis_kelamin: enum(L,P)&lt;br&gt;usia_bulan: int&lt;br&gt;median: decimal&lt;br&gt;minus1sd...minus3sd: decimal&lt;br&gt;plus1sd...plus3sd: decimal" style="verticalAlign=top;align=left;overflow=fill;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="340" width="200" height="160" as="geometry" /></mxCell>
+        <!-- Relations -->
+        <mxCell value="1 — *" style="endArrow=none;html=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="e2" target="e3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="1 — *" style="endArrow=none;html=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="e3" target="e4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="1 — *" style="endArrow=none;html=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="e3" target="e5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="1 — 1" style="endArrow=none;html=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1" source="e3" target="e6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="referensi_id" style="endArrow=none;html=1;strokeColor=#000000;dashed=1;fontSize=10;" edge="1" parent="1" source="e1" target="e3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="recorded_by" style="endArrow=none;html=1;strokeColor=#000000;dashed=1;fontSize=10;" edge="1" parent="1" source="e1" target="e4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell value="recorded_by" style="endArrow=none;html=1;strokeColor=#000000;dashed=1;fontSize=10;" edge="1" parent="1" source="e1" target="e5"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

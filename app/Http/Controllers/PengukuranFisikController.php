@@ -22,18 +22,30 @@ class PengukuranFisikController extends Controller
     {
         $query = PengukuranFisik::with(['siswa.kelas', 'recorder']);
 
+        // Default: tampilkan pengukuran bulan ini jika tidak ada filter apapun
+        $hasFilter = $request->filled('bulan') || $request->filled('kelas_id') || $request->filled('search');
+        $bulan = $request->filled('bulan') ? $request->bulan : ($hasFilter ? null : date('Y-m'));
+
+        if ($bulan) {
+            $parsed = \Carbon\Carbon::createFromFormat('Y-m', $bulan);
+            $query->whereYear('tgl_ukur', $parsed->year)
+                  ->whereMonth('tgl_ukur', $parsed->month);
+        }
+
         if ($request->filled('kelas_id')) {
             $query->whereHas('siswa', fn($q) => $q->where('kelas_id', $request->kelas_id));
         }
 
-        if ($request->filled('bulan')) {
-            $query->whereMonth('tgl_ukur', $request->bulan);
+        if ($request->filled('search')) {
+            $search = $request->search;
+            $query->whereHas('siswa', fn($q) => $q->where('nama_lengkap', 'like', "%{$search}%")
+                ->orWhere('nisn', 'like', "%{$search}%"));
         }
 
         $pengukuran = $query->orderBy('tgl_ukur', 'desc')->paginate(20);
         $kelasList = Kelas::orderBy('nama_kelas')->get();
 
-        return view('pengukuran.index', compact('pengukuran', 'kelasList'));
+        return view('pengukuran.index', compact('pengukuran', 'kelasList', 'bulan'));
     }
 
     public function create()
@@ -47,9 +59,20 @@ class PengukuranFisikController extends Controller
      */
     public function getSiswaByKelas(Request $request)
     {
-        $siswa = Siswa::where('kelas_id', $request->kelas_id)
+        $siswa = Siswa::with('riwayatKesehatan')
+            ->where('kelas_id', $request->kelas_id)
             ->orderBy('nama_lengkap')
-            ->get(['id', 'nisn', 'nama_lengkap', 'tanggal_lahir', 'jenis_kelamin']);
+            ->get()
+            ->map(function ($s) {
+                return [
+                    'id' => $s->id,
+                    'nisn' => $s->nisn,
+                    'nama_lengkap' => $s->nama_lengkap,
+                    'tanggal_lahir' => $s->tanggal_lahir,
+                    'jenis_kelamin' => $s->jenis_kelamin,
+                    'alergi_makanan' => $s->riwayatKesehatan?->alergi_makanan ?? '',
+                ];
+            });
 
         return response()->json($siswa);
     }

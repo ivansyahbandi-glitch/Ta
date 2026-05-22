@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="22.0.0">
+  <diagram name="Sequence: Login (User + Sistem)" id="seq-login">
+    <mxGraphModel dx="900" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Sequence Diagram: Login (User dan Sistem)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=14;strokeColor=none;fillColor=none;" vertex="1" parent="1"><mxGeometry x="200" y="10" width="400" height="30" as="geometry" /></mxCell>
+        <!-- Lifelines -->
+        <mxCell id="u" value="User" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;size=40;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="100" y="50" width="100" height="500" as="geometry" /></mxCell>
+        <mxCell id="b" value="Browser" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;size=40;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="280" y="50" width="100" height="500" as="geometry" /></mxCell>
+        <mxCell id="c" value="AuthController" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;size=40;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="460" y="50" width="100" height="500" as="geometry" /></mxCell>
+        <mxCell id="d" value="Database" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;size=40;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="50" width="100" height="500" as="geometry" /></mxCell>
+        <!-- Messages -->
+        <mxCell value="1: Input email, password" style="html=1;verticalAlign=bottom;endArrow=block;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="150" y="120" as="sourcePoint" /><mxPoint x="330" y="120" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell value="2: POST /login" style="html=1;verticalAlign=bottom;endArrow=block;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="330" y="160" as="sourcePoint" /><mxPoint x="510" y="160" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell value="3: Validasi credentials" style="html=1;verticalAlign=bottom;endArrow=block;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="510" y="200" as="sourcePoint" /><mxPoint x="690" y="200" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell value="4: Return user data" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="690" y="240" as="sourcePoint" /><mxPoint x="510" y="240" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell value="5: Cek role (admin/guru/ortu)" style="html=1;verticalAlign=bottom;endArrow=block;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="510" y="280" as="sourcePoint" /><mxPoint x="510" y="310" as="targetPoint" /><Array as="points"><mxPoint x="550" y="280" /><mxPoint x="550" y="310" /></Array></mxGeometry></mxCell>
+        <mxCell value="6: Redirect ke dashboard sesuai role" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="510" y="350" as="sourcePoint" /><mxPoint x="330" y="350" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell value="7: Tampilkan Dashboard" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="330" y="390" as="sourcePoint" /><mxPoint x="150" y="390" as="targetPoint" /></mxGeometry></mxCell>
+        <!-- Alt: Login gagal -->
+        <mxCell value="alt [login gagal]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=100;height=20;fillColor=#ffffff;strokeColor=#000000;fontSize=10;fontStyle=2;dashed=1;" vertex="1" parent="1"><mxGeometry x="120" y="420" width="430" height="70" as="geometry" /></mxCell>
+        <mxCell value="8: Return error 'Kredensial tidak valid'" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#000000;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="510" y="460" as="sourcePoint" /><mxPoint x="150" y="460" as="targetPoint" /></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
